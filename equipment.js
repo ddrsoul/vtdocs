@@ -1,7 +1,7 @@
 // Чтобы добавить документ: положите PDF в docs/<папка>/ и добавьте строку в files.
 const EQUIPMENT = [
   { name: "HD5L", desc: "Преобразователь частоты для лифтов с редукторной и безредукторной лебёдкой", files: [
-    { title: "Быстрый запуск v1.16 (рус.)", path: "docs/hd5l/quick-start-ru.pdf" },
+    { title: "Быстрый запуск v1.16 (рус.)", path: "docs/hd5l/quick-start-ru-v1.16.pdf" },
     { title: "Руководство пользователя (рус.)", path: "docs/hd5l/manual-ru.pdf" },
     { title: "HD5L-PLUS: User Manual (англ.)", path: "docs/hd5l/plus-manual-en.pdf" },
   ] },
@@ -15,19 +15,19 @@ const EQUIPMENT = [
     { title: "LA500: Technical Manual (англ.)", path: "docs/yaskawa/la500-tm-en.pdf" },
   ] },
   { name: "MONT20", desc: "Частотные преобразователи Hpmont", files: [
-    { title: "Быстрый запуск v1.8", path: "docs/mont20/quick-start-ru.pdf" },
+    { title: "Быстрый запуск v1.8", path: "docs/mont20/quick-start-ru-v1.8.pdf" },
     { title: "Контроллер дверей: руководство пользователя (рус.)", path: "docs/mont20/door-controller-manual-ru.pdf" },
   ] },
   { name: "УКЗ-ВТ", desc: "Устройство контроля загрузки лифта", files: [
-    { title: "Руководство по эксплуатации v5.10", path: "docs/ukz-vt/manual-v5.4.pdf" },
+    { title: "Руководство по эксплуатации v5.10", path: "docs/ukz-vt/manual-v5.10.pdf" },
     { title: "Быстрый запуск v9.0 (230V)", path: "docs/ukz-vt/quick-start-230v.pdf" },
     { title: "Быстрый запуск v9.0 (24V)", path: "docs/ukz-vt/quick-start-24v.pdf" },
   ] },
   { name: "ФБ-ВТ", desc: "Фотобарьер для лифтов", files: [
-    { title: "Руководство по эксплуатации v3.0 (10410, 12390, 12410)", path: "docs/fb-vt/manual-v2.6.pdf" },
+    { title: "Руководство по эксплуатации v3.0 (10410, 12390, 12410)", path: "docs/fb-vt/manual-v3.0.pdf" },
   ] },
   { name: "Лебедки VT", desc: "Безредукторные лебёдки", files: [
-    { title: "Документация VT40 / VT48 / VT32X / VT52D v1.17", path: "docs/vt-winches/vt40-vt48-vt32x.pdf" },
+    { title: "Документация VT40 / VT48 / VT32X / VT52D v1.17", path: "docs/vt-winches/vt40-vt48-vt32x-vt52d-v1.17.pdf" },
   ] },
   { name: "Фильтры ФП-ВТ", desc: "ЭМС-фильтры", files: [
     { title: "ЭМС-фильтры: каталог", path: "docs/fp-vt/emc-filter-catalog.pdf" },
